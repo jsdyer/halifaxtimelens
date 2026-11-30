@@ -4,6 +4,7 @@ Compare Halifax and Dartmouth aerial photographs from 1947 and 1977, then find n
 
 <!-- coolcode:guide -->
 Open a named harbour viewpoint to compare three matched image extracts, browse dated archive photographs and return to the same place in the map. Start with Cogswell and Scotia Square to compare the blocks before clearance with the 1977 mosaic, then open the 1961 photograph and the later demolition view. At the ferry terminal, see the closest 1955 and 2001 archive references within one kilometre, show the indexed points on both maps, and save references to a downloadable GeoJSON notebook.
+The Fairview Lawn preset centres the cemetery neighbourhood in both aerial surveys and links to the 1912 Titanic burial records.
 <!-- /coolcode:guide -->
 
 **[Open the live browser tool](https://coolcode.ca/halifaxtimelens/)** · [CoolCode catalogue](https://coolcode.ca/)
