@@ -47,6 +47,13 @@ def main():
                     page.mouse.move(box['x']+box['width']*.65,handle['y']+handle['height']/2)
                     page.mouse.up()
                     assert 63 <= int(page.locator('#reveal').input_value()) <= 67
+                    page.locator('#expand').click()
+                    expect(page.locator('#lightbox #comparison')).to_be_visible()
+                    page.locator('#reveal').fill('39')
+                    page.keyboard.press('Escape')
+                    expect(page.locator('#expand')).to_be_focused()
+                    expect(page.locator('#explore #reveal')).to_have_value('39')
+                    assert '39%' in page.locator('#right-map').get_attribute('style')
                     page.locator('#photo-ferry').click()
                     expect(page.locator('#photo-count')).to_contain_text('16 indexed photographs')
                     page.locator('#photo-year').select_option('1955')

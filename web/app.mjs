@@ -110,11 +110,11 @@ function showStory(key, moveMap) {
   for (const record of story.records) {
     const article = el('article');
     article.append(el('strong', record.date), el('h3', record.title), el('p', record.note),
-      link('Open photograph · ' + record.ref + ' ↗', record.url));
+      link('Open photograph · ' + record.ref, record.url));
     cards.append(article);
   }
   $('story-records').append(el('h3', story.question), el('p', story.look), cards);
-  if (story.context) $('story-records').append(link(story.context.title + ' ↗', story.context.url));
+  if (story.context) $('story-records').append(link(story.context.title, story.context.url));
 }
 
 for (const [key, story] of Object.entries(stories)) {
@@ -130,8 +130,30 @@ $('story').onchange = () => {
   else place('waterfront');
 };
 
-for(const [key,p] of Object.entries(PLACES)){const b=el('button',p.name+' ↗');b.dataset.place=key;b.setAttribute('aria-pressed',String(key==='waterfront'));b.onclick=()=>place(key);$('places').append(b);}$('reset').onclick=()=>place('waterfront');$('share').onclick=()=>{const c=map.getCenter();share({lat:c.lat.toFixed(5),lng:c.lng.toFixed(5),z:map.getZoom(),left:$('left-year').value,right:$('right-year').value,split:$('reveal').value,story:$('story').value,...photoSettings()});};updateLayers();reveal();
+for(const [key,p] of Object.entries(PLACES)){const b=el('button',p.name);b.dataset.place=key;b.setAttribute('aria-pressed',String(key==='waterfront'));b.onclick=()=>place(key);$('places').append(b);}$('reset').onclick=()=>place('waterfront');$('share').onclick=()=>{const c=map.getCenter();share({lat:c.lat.toFixed(5),lng:c.lng.toFixed(5),z:map.getZoom(),left:$('left-year').value,right:$('right-year').value,split:$('reveal').value,story:$('story').value,...photoSettings()});};updateLayers();reveal();
 
+
+// Reuse the same two Leaflet instances so the centre, zoom and divider survive
+// a trip through the lightbox. The existing ResizeObserver updates their tiles.
+const panel = document.querySelector('.comparison-panel');
+const lightbox = $('lightbox');
+const expand = $('expand');
+expand.addEventListener('click', () => {
+  if (lightbox.open) {
+    lightbox.close();
+    return;
+  }
+  lightbox.append(panel);
+  expand.querySelector('span').textContent = 'Close';
+  lightbox.showModal();
+  expand.focus({preventScroll:true});
+});
+lightbox.addEventListener('close', () => {
+  $('explore').prepend(panel);
+  expand.querySelector('span').textContent = 'Expand';
+  expand.focus({preventScroll:true});
+});
+$('share-url').addEventListener('focus', event => event.target.select());
 
 const handle = $('drag-handle');
 function dragSplit(event) {
