@@ -215,10 +215,12 @@ summary{font-weight:700}
   .identity h1{margin-top:.3rem;font-size:.7rem}
   .tool-name{font-size:clamp(1.84rem,8.6vw,2.6rem)}
   .task-entries{padding:16px 10px}
-  .frame:before{max-height:82px}
-  #comparison{height:clamp(278px,37vh,390px)}
+  .frame:before{height:clamp(42px,13vw,70px);aspect-ratio:auto;margin-bottom:.22rem}
+  .task-entries{padding-block:14px;margin-block:-.25rem}
+  .workbench{gap:.75rem}
+  #comparison{height:clamp(270px,34vh,390px)}
   .comparison-heading{flex-wrap:wrap;gap:.52rem;padding:.55rem 0}
-  .comparison-heading h2{font-size:1rem}
+  .comparison-heading h2{font-size:1rem;min-width:0;flex:1}
   .comparison-heading a{font-size:.76rem}
   #expand{font-size:.76rem;gap:.3rem;padding:.38rem}
   .map-bar{gap:.3rem;font-size:.7rem}
