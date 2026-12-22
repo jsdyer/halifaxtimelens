@@ -105,3 +105,9 @@ This is an interim mitigation, not a scheduling guarantee: GitHub does not docum
 
 - [Cogswell Interchange Before and After in Aerial Photos](https://coolcode.ca/halifaxtimelens/cogswell.html). Look inland from the Halifax waterfront toward Duke Street. Compare the 1947 street grid with the 1977 interchange, then open the guide’s dated photographs to follow the demolition and development around Scotia Square.
 - [Dartmouth Ferry Landing in Historical Aerial Photos](https://coolcode.ca/halifaxtimelens/dartmouth-ferry.html). Follow the Dartmouth ferry landing from the 1947 aerial photograph to the September 2025 satellite image. Drag the divider over the shoreline and open the guide’s archival records for views of the terminal.
+
+## Comparing eight Halifax map scales
+
+[Early maps](https://coolcode.ca/halifaxtimelens/#early-maps) compares a fixed ground distance on eight sheets from CO 700 at The National Archives, Kew. The entries were manually selected from the [Discovery API search](https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=%22Halifax%22%20%22Nova%20Scotia%22&sps.page=1&sps.resultsPageSize=10) on 22 December 2026 and checked against each record at /API/records/v1/details/{id}. The page credits The National Archives and links each description. Only dates, references, scales and original labels are used. There are no image copies, visitor API calls or scheduled requests.
+
+Each data-feet value gives ground feet per paper inch. Divide ground centimetres by 12 times this value to obtain centimetres on paper. At any distance, the longest bar corresponds to 600 feet per inch. The later date of the Admiralty record covers correspondence. Keep the 1889 survey distinct from the 1906 file date and retain the uncertain date of the sailing directions.
