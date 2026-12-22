@@ -24,6 +24,80 @@
         "note": "A police photograph looks west across the redevelopment area as buildings are cleared for Scotia Square."
       }
     ],
+    "works": [
+      {
+        "ref": "102-39-1-1291",
+        "title": "Scotia Square development area",
+        "date": "1967",
+        "count": 10,
+        "note": "Inside businesses on Barrington, Duke, Argyle and Buckingham before demolition.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=e046eb03-ed79-431a-afbc-b36c66410b29"
+      },
+      {
+        "ref": "102-39-1-1292",
+        "title": "Cogswell Interchange construction",
+        "date": "1968-01",
+        "count": 4,
+        "note": "The old jetty comes down and workers place fill along the waterfront.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=a77f6a3c-6fcf-46fa-bbab-dd21732c0424"
+      },
+      {
+        "ref": "102-39-1-1295",
+        "title": "Scotia Square excavation site",
+        "date": "1968-01",
+        "count": 8,
+        "note": "Snow on the excavation site, with Barrington Street businesses behind it.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=c39c9125-22a6-4baf-a6f3-652a64980108"
+      },
+      {
+        "ref": "102-39-1-1296",
+        "title": "Scotia Square/Cogswell Interchange construction",
+        "date": "1968-01",
+        "count": 12,
+        "note": "The two construction sites appear in the same file. Compare the waterfront with the excavation inland.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=2d7ffe1e-50e1-453b-bdfb-73b48f6b7e15"
+      },
+      {
+        "ref": "102-39-1-1297",
+        "title": "Cogswell Interchange construction",
+        "date": "1968-01-21",
+        "count": 5,
+        "note": "A dated view of the old jetty coming down. Compare it with the month-only January files.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=df5f90ba-9bec-4d70-b5ab-a6681b3c892c"
+      },
+      {
+        "ref": "102-39-1-1298",
+        "title": "Scotia Square",
+        "date": "1968-02-09",
+        "count": 15,
+        "note": "Crews remove material from the excavation. Look for the same edges in the leap-day file.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=ddab2c1a-d3ed-4aeb-8c5a-b208f28679a3"
+      },
+      {
+        "ref": "102-39-1-1299",
+        "title": "Scotia Square excavation site",
+        "date": "1968-02-29",
+        "count": 10,
+        "note": "Follow the excavation three weeks after the February 9 photographs.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=47f50848-bd57-4371-8e6e-1a42305999c7"
+      },
+      {
+        "ref": "102-39-1-1294",
+        "title": "Cogswell Interchange construction",
+        "date": "1968-03",
+        "count": 12,
+        "note": "Fill at the old jetty site and another view along Duke Street.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=512df822-7027-4801-8748-0b636ac6c65f"
+      },
+      {
+        "ref": "102-39-1-1293",
+        "title": "Duke St. [between Granville St. and Hollis St.]",
+        "date": "1968-03-20",
+        "count": 12,
+        "note": "Street work between Granville and Hollis. Compare the pipe work with the March interchange file.",
+        "url": "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=953b2e5d-76fe-4ce2-8f0f-24543dd4441b"
+      }
+    ],
     "slug": "cogswell-scotia-square",
     "width_m": 1450,
     "next": "ferry",

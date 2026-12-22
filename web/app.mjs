@@ -114,6 +114,21 @@ function showStory(key, moveMap) {
     cards.append(article);
   }
   $('story-records').append(el('h3', story.question), el('p', story.look), cards);
+  if (story.works?.length) {
+    const files = el('details', '', 'works-files');
+    const count = story.works.reduce((sum, item) => sum + item.count, 0);
+    files.append(el('summary', 'Construction in 1967–68 · ' + story.works.length + ' files · ' + count + ' photographs'));
+    files.append(el('p', 'Start inside the shops, then follow the work from the old jetty to Duke Street. Open a file to see the archive’s full description and any digitized images.'));
+    const list = el('ul');
+    for (const item of story.works) {
+      const row = el('li');
+      row.append(el('strong', item.date + ' · ' + item.count + ' photographs'),
+        link(item.title + ' · ' + item.ref, item.url), el('p', item.note));
+      list.append(row);
+    }
+    files.append(list, el('p', 'Halifax Municipal Archives · City of Halifax Engineering and Works Department photographs. Credited to [Staff of the Engineering and Works Department]. Dates retain the precision of the catalogue. File totals include photographs that may be offline.'));
+    $('story-records').append(files);
+  }
   if (story.context) $('story-records').append(link(story.context.title, story.context.url));
 }
 

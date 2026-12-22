@@ -31,6 +31,12 @@ Four guides centre the mosaics on the subject of a pair of historical photograph
 
 The year cards summarise the complete municipal index within the chosen radius and identify the closest record in each year. The year selector filters the list and optional map dots. Proximity measures the distance between indexed locations and the map centre. The photo may face a different direction or cover different ground. Each saved location exports with its municipal ID, archival reference, year, coordinates and catalogue URL when supplied. The GeoJSON also records the index source and retrieval date.
 
+## From the shops to the old jetty
+
+[The Cogswell files](https://coolcode.ca/halifaxtimelens/records/cogswell-scotia-square/#works) and the map guide use the same nine Halifax Municipal Archives file descriptions, 102-39-1-1291 through 1299. On 22 December 2026 each code, date and title was checked against its catalogue record. The physical descriptions add up to 88 photographs. Each record credits the staff of the Engineering and Works Department in brackets. Dates with no day or month stay partial. A file can contain multiple photographs and positions, so these files do not add points to the municipal map or change its nearby totals.
+
+The links and short reading notes in `web/viewpoints.json` are manually curated. Recheck the retrieval code, credit and physical description on the individual record before editing. No photographs from those files are mirrored here.
+
 ## Named viewpoints
 
 The [viewpoint directory](https://coolcode.ca/halifaxtimelens/records/) follows the two ferry landings, Cogswell and Scotia Square, Point Pleasant and the container terminal, and Shannon Park and the MacKay Bridge. Each place has a permanent page with three matched north-up images, an exact map link for each pair of layers, and a connection to another stop. The [Dartmouth ferry landing](https://coolcode.ca/halifaxtimelens/records/dartmouth-ferry-landing/) connects the archive’s 1950s Portland Street and 1960s Queen Street photographs with a separately sourced postal history.

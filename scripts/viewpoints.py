@@ -83,6 +83,14 @@ def body(key, stop, stops, edition):
             title=source(record["url"],record["title"])
             body.append(f'<li><strong>{e(record["date"])}</strong><h3>{title}</h3><p>{e(record["note"])}</p><small>Halifax Municipal Archives · {e(record["ref"])}</small></li>')
         body.append('</ul><p class="view-note">These oblique photographs each show the area from their own viewing angle.</p>')
+    if stop.get("works"):
+        files=stop["works"]
+        count=sum(row["count"] for row in files)
+        body.append(f'<h2 id="works">Construction in 1967–68</h2><p>These {len(files)} files describe {count} photographs. Start inside the shops, then follow the work from the old jetty to Duke Street. Select a file for its catalogue record and any digitized images.</p><ul class="works-list">')
+        for row in files:
+            title=source(row["url"], row["title"]+" · "+row["ref"])
+            body.append(f'<li><strong>{e(row["date"])} · {row["count"]} photographs</strong>{title}<p>{e(row["note"])}</p></li>')
+        body.append('</ul><p class="view-note">Halifax Municipal Archives · City of Halifax Engineering and Works Department photographs. Credited to [Staff of the Engineering and Works Department]. Dates retain the precision of the catalogue. File totals include photographs that may be offline.</p>')
     body.append(photo_section(nearby(stop,edition["photos"]),edition))
     if stop.get("context"):
         context=stop["context"]
