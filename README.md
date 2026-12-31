@@ -4,6 +4,7 @@ Compare Halifax and Dartmouth aerial photographs from 1947 and 1977, then find n
 
 <!-- coolcode:guide -->
 Open a named harbour viewpoint to compare three matched image extracts, browse dated archive photographs and return to the same place in the map. Start with Cogswell and Scotia Square to compare the blocks before clearance with the 1977 mosaic, then open the 1961 photograph and the later demolition view. At the ferry terminal, see the closest 1955 and 2001 archive references within one kilometre, show the indexed points on both maps, and save references to a downloadable GeoJSON notebook.
+In the 1967–68 street gallery, open 1294.12 and compare the Trading Post corner on Duke and Granville in 1947 and 1977. The gold circle marks the subject area. The 52 scans include tentative locations, each with evidence and a search radius.
 The Fairview Lawn preset centres the cemetery neighbourhood in both aerial surveys and links to the 1912 Titanic burial records.
 <!-- /coolcode:guide -->
 
@@ -35,7 +36,11 @@ The year cards summarise the complete municipal index within the chosen radius a
 
 [The Cogswell files](https://coolcode.ca/halifaxtimelens/records/cogswell-scotia-square/#works) and the map guide use the same nine Halifax Municipal Archives file descriptions, 102-39-1-1291 through 1299. On 22 December 2026 each code, date and title was checked against its catalogue record. The physical descriptions add up to 88 photographs. Each record credits the staff of the Engineering and Works Department in brackets. Dates with no day or month stay partial. A file can contain multiple photographs and positions, so these files do not add points to the municipal map or change its nearby totals.
 
-The links and short reading notes in `web/viewpoints.json` are manually curated. Recheck the retrieval code, credit and physical description on the individual record before editing. No photographs from those files are mirrored here.
+The links and short reading notes in `web/viewpoints.json` are manually curated. Recheck the retrieval code, credit and physical description on the individual record before editing. The [street gallery](https://coolcode.ca/halifaxtimelens/records/cogswell-scotia-square/photos/) presents 52 low-resolution catalogue scans with permission for this project. Each links back to its source. The photographs remain separate from any software licence. Review permission before 31 December 2041.
+
+The 31 December 2026 review in `web/works.json` records each scan’s caption, checksum and subject evidence. The gallery shows the original perspective. The two maps draw the same estimated search area around each subject. Use the high or medium confidence filters for the 36 better-supported views. The other 16 are proposals for review, including six possible views of one fill site below Brunswick Street United Church. Repeated positions are intentional.
+
+The offline build validates the reviewed images and produces a [CSV](https://coolcode.ca/halifaxtimelens/data/Halifax-Time-Lens-HMA-Coordinates.csv) and [GeoJSON](https://coolcode.ca/halifaxtimelens/data/Halifax-Time-Lens-HMA-Subjects.geojson). Sum the CSV’s “Photographs represented” column for 88. The 36 unseen photographs remain grouped by file with blank coordinates. GeoJSON contains 52 WGS 84 points in longitude, latitude order. They describe subjects, with no claim to exact camera positions or rectified footprints.
 
 ## Named viewpoints
 

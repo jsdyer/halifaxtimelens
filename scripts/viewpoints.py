@@ -1,5 +1,6 @@
 """Print source-backed, script-free Halifax viewpoints from the same edition as the map."""
 from collections import defaultdict
+from streets import ROUTE, previews, publish_works
 from html import escape
 import json
 from math import asin, cos, radians, sin, sqrt
@@ -65,7 +66,7 @@ def photo_section(results, edition):
     return "<h2>Photo index within one kilometre</h2><p>"+intro+"</p><ul>"+"".join(rows)+"</ul><p>"+index_link+"</p>"
 
 
-def body(key, stop, stops, edition):
+def body(key, stop, stops, edition, works):
     root="../../"
     choices=link(map_url(root,key,stop,"1947","1977",True),"Compare 1947 with 1977 on the map")
     choices+=" · "+link(map_url(root,key,stop,"1977","satellite",True),"Compare 1977 with 2025")
@@ -86,7 +87,7 @@ def body(key, stop, stops, edition):
     if stop.get("works"):
         files=stop["works"]
         count=sum(row["count"] for row in files)
-        body.append(f'<h2 id="works">Construction in 1967–68</h2><p>These {len(files)} files describe {count} photographs. Start inside the shops, then follow the work from the old jetty to Duke Street. Select a file for its catalogue record and any digitized images.</p><ul class="works-list">')
+        body.append(f'<h2 id="works">Construction in 1967–68</h2><p>The Archives lists {count} photographs in {len(files)} files. Explore the {len(works["photos"])} public scans below, from shop interiors to trucks carrying fill through the city.</p>' + previews(works) + '<h3>All nine catalogue files</h3><ul class="works-list">')
         for row in files:
             title=source(row["url"], row["title"]+" · "+row["ref"])
             body.append(f'<li><strong>{e(row["date"])} · {row["count"]} photographs</strong>{title}<p>{e(row["note"])}</p></li>')
@@ -115,13 +116,17 @@ def publish_viewpoints(stage,tool):
         url=base+path
         nav=link(root,"Halifax Time Lens")+link(root+"records/","All harbour viewpoints")
         footer=source(MOSAICS,"Natural Resources Canada · Open Government Licence – Canada")+" · "+source("https://dataspace.copernicus.eu/terms-and-conditions","Contains modified Copernicus Sentinel data 2025")+" · "+link("https://coolcode.ca/","CoolCode.ca")
-        html=f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Halifax Time Lens</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(url)}"><link rel="stylesheet" href="{root}style.css"><link rel="icon" href="{root}favicon.svg"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
+        extra = f'<link rel="stylesheet" href="{root}gallery.css">' if path == ROUTE else ''
+        html=f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Halifax Time Lens</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(url)}"><link rel="stylesheet" href="{root}style.css">{extra}<link rel="icon" href="{root}favicon.svg"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
 <body class="view-page" data-tool-id="halifaxtimelens"><a class="skip" href="#main">Skip to record</a><header class="topbar"><nav aria-label="Explore the harbour">{nav}</nav></header><main id="main"><h1>{e(title)}</h1>{content}</main><footer><div>Municipal photo index retrieved {e(edition["retrieved"])}. Weekly check scheduled for Wednesdays at 09:38 UTC. Historical survey dates and the 2025 observation stay attached to their images.</div><div>{footer}</div></footer></body></html>'''
         dest=stage/path/"index.html"
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_text(html,encoding="utf-8")
         ET.SubElement(ET.SubElement(sitemap,"url"),"loc").text=url
 
+    works, gallery = publish_works(stage, stops['cogswell']['works'], base)
+    save(ROUTE, "Halifax at street level, 1967–68",
+         "Explore 52 Halifax Municipal Archives photographs of Scotia Square, Duke Street and the old waterfront. Compare the scenes on historical aerial maps.", gallery)
     slugs=[stop["slug"] for stop in stops.values()]
     if len(slugs)!=len(set(slugs)) or any(not re.fullmatch("[a-z0-9]+(?:-[a-z0-9]+)*",value) for value in slugs):
         raise ValueError("Viewpoint routes must be unique slugs")
@@ -132,7 +137,7 @@ def publish_viewpoints(stage,tool):
                 raise ValueError(f'Missing {year} image for {stop["title"]}')
         title=stop["title"]+" in aerial photographs"
         description=f'{stop["title"]} in the 1947 and 1977 Halifax mosaics and the September 2025 satellite scene. {stop["question"]}'
-        save("records/"+stop["slug"]+"/",title,description,body(key,stop,stops,edition))
+        save("records/"+stop["slug"]+"/",title,description,body(key,stop,stops,edition,works))
         path=stop["slug"]+"/"
         cards.append(f'<li><a href="{e(path)}"><img src="../data/viewpoints/{e(stop["slug"])}-1977.webp" width="540" height="360" alt=""><strong>{e(stop["title"])}</strong></a><p>{e(stop["question"])}</p></li>')
     title="Halifax and Dartmouth harbour viewpoints"

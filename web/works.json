@@ -1,0 +1,542 @@
+{
+  "reviewed": "2026-12-31",
+  "locations": {
+    "duke": {
+      "label": "Duke Street, Granville to Hollis",
+      "lat": 44.64943,
+      "lng": -63.57412,
+      "radius": 40,
+      "kind": "block",
+      "confidence": "high",
+      "evidence": "The Archives identifies the block. Its midpoint lies between HRM street intersections 7950 and 8174. The views run both uphill and downhill.",
+      "sources": [
+        "https://services2.arcgis.com/11XBiaBYA9Ep0yNJ/ArcGIS/rest/services/Street_Intersections/FeatureServer/0/query?where=1%3D1&geometry=-63.583%2C44.648%2C-63.569%2C44.656&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "trading": {
+      "label": "Trading Post Ltd., 1854 Granville Street",
+      "lat": 44.64943,
+      "lng": -63.57462,
+      "radius": 25,
+      "kind": "corner",
+      "confidence": "high",
+      "evidence": "The Archives identifies the shop on the northwest corner of Duke and Granville. The point sits just northwest of HRM intersection 7950.",
+      "sources": [
+        "https://services2.arcgis.com/11XBiaBYA9Ep0yNJ/ArcGIS/rest/services/Street_Intersections/FeatureServer/0/query?where=1%3D1&geometry=-63.583%2C44.648%2C-63.569%2C44.656&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "brunswick": {
+      "label": "Duke and Brunswick streets",
+      "lat": 44.64859,
+      "lng": -63.57773,
+      "radius": 40,
+      "kind": "corner",
+      "confidence": "high",
+      "evidence": "The Archives places these three frames at the corner below Citadel Hill. The point uses HRM intersection 2543.",
+      "sources": [
+        "https://services2.arcgis.com/11XBiaBYA9Ep0yNJ/ArcGIS/rest/services/Street_Intersections/FeatureServer/0/query?where=1%3D1&geometry=-63.583%2C44.648%2C-63.569%2C44.656&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7078027.183%2C5566275.474%2C-7076468.710%2C5567527.330&WIDTH=1410&HEIGHT=1120&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1977-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "howards": {
+      "label": "Howard’s warehouse, Belle Lane",
+      "lat": 44.65115,
+      "lng": -63.57572,
+      "radius": 55,
+      "kind": "building",
+      "confidence": "medium",
+      "evidence": "Match the words “Big Food House”, the arched window, the drainpipe and the basement grille with HMA 102-16N-0016.54. The point follows the lane uphill from Upper Water on the 1947 mosaic.",
+      "sources": [
+        "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=cd6dd40a-194f-4a28-8b66-ac91118df1dc",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "tavern": {
+      "label": "Buckingham and Barrington streets",
+      "lat": 44.6502,
+      "lng": -63.57552,
+      "radius": 35,
+      "kind": "corner",
+      "confidence": "medium",
+      "evidence": "The vertical tavern sign, glass blocks and upper windows match the southeast corner in HMA 102-105-1.33. The point estimates the former junction on the 1947 mosaic.",
+      "sources": [
+        "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=4a572c0d-04ae-46ec-b8ec-3d2136c8fa7d",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "allen": {
+      "label": "L. W. Allen quarry, 3733 Gottingen Street",
+      "lat": 44.67165,
+      "lng": -63.61075,
+      "radius": 150,
+      "kind": "site",
+      "confidence": "medium",
+      "evidence": "The Archives names this quarry for frames 1299.9–11. The point marks the centre of today’s Merv Sullivan Park (HRM park 1864). The old pit boundary may differ.",
+      "sources": [
+        "https://notyourgrandfathersmining.ca/node/746",
+        "https://services2.arcgis.com/11XBiaBYA9Ep0yNJ/ArcGIS/rest/services/HRM_Parks_2/FeatureServer/0/query?where=1%3D1&geometry=-63.612%2C44.671%2C-63.609%2C44.672&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson"
+      ]
+    },
+    "north": {
+      "label": "Scotia Square excavation, north pad",
+      "lat": 44.6509,
+      "lng": -63.5769,
+      "radius": 110,
+      "kind": "site",
+      "confidence": "medium",
+      "evidence": "The original file names the north pad. The Trade Mart and the businesses across Barrington bracket the site on the 1947 and 1977 mosaics. The point represents the excavation area.",
+      "sources": [
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7078027.183%2C5566275.474%2C-7076468.710%2C5567527.330&WIDTH=1410&HEIGHT=1120&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1977-07-01T12%3A00%3A00Z",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7078027.183%2C5566275.474%2C-7076468.710%2C5567527.330&WIDTH=1410&HEIGHT=1120&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "jetty": {
+      "label": "Old jetty, Upper Water waterfront",
+      "lat": 44.6514,
+      "lng": -63.5736,
+      "radius": 130,
+      "kind": "waterfront area",
+      "confidence": "medium",
+      "evidence": "The catalogue identifies the jetty operation. Morse’s Teas and the City Market in 1292.12 help place the former shoreline north of Historic Properties on the 1947 and 1977 mosaics. The exact pier remains uncertain.",
+      "sources": [
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1977-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "bowling": {
+      "label": "Possible Conn & Martel bowling alley, Buckingham Street",
+      "lat": 44.64986,
+      "lng": -63.57589,
+      "radius": 35,
+      "kind": "building",
+      "confidence": "tentative",
+      "evidence": "The Archives suggests Conn & Martel for the lanes. Compare the counter and bowling notices across the four scenes. HMA 102-16N-0016.37 and 102-39-1-29 suggest the southeast corner at Argyle on the 1947 mosaic. The business identification needs review.",
+      "sources": [
+        "https://archive.halifax.ca/archive/final/Portal/Default.aspx?component=AABC&record=7c98c8fc-b619-44fe-a75f-3284bad0d817",
+        "https://archive.halifax.ca/archive/final/Portal/Default.aspx?component=AABC&record=cc76e2b4-bb61-4a33-973d-5b7f2010ed05",
+        "https://www.flickr.com/photos/halifaxarchives/33699132865",
+        "https://www.flickr.com/photos/halifaxarchives/32856409404",
+        "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1967-03-30to1967-04-13p0327-0354.pdf#page=1",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "print": {
+      "label": "Possible Allen Print, 5211 Duke Street",
+      "lat": 44.64927,
+      "lng": -63.5754,
+      "radius": 35,
+      "kind": "building",
+      "confidence": "tentative",
+      "evidence": "The marked column connects 1291.9 with 1291.10. Cartons suggest Allen Print on Duke (HMA 102-39-1-765 and 102-16N-0016.39). The 1967 council list also places Halcraft Printing on nearby Argyle, so the address needs review.",
+      "sources": [
+        "https://archive.halifax.ca/archive/final/Portal/Default.aspx?component=AABC&record=c4dfbe72-5d11-4f3f-bd95-a9bbfe504709",
+        "https://archive.halifax.ca/archive/final/Portal/Default.aspx?component=AABC&record=2f03d827-e99a-4ecc-ad18-8f7a92815724",
+        "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1967-03-30to1967-04-13p0327-0354.pdf#page=1",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "shops": {
+      "label": "Former Barrington, Duke, Argyle and Buckingham block",
+      "lat": 44.64955,
+      "lng": -63.5757,
+      "radius": 75,
+      "kind": "block",
+      "confidence": "tentative",
+      "evidence": "The four streets in the catalogue bound one redevelopment block on plan TT-7-16943 in the 30 March 1967 Halifax council minutes, pp. 327–328. The point estimates the block centre on the 1947 mosaic. The room remains unidentified.",
+      "sources": [
+        "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1967-03-30to1967-04-13p0327-0354.pdf#page=1",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    },
+    "pit": {
+      "label": "Possible fill site near Barrington and former Proctor Street",
+      "lat": 44.65276,
+      "lng": -63.5803,
+      "radius": 50,
+      "kind": "site",
+      "confidence": "tentative",
+      "evidence": "The Archives leaves this site unidentified and rules out the L. W. Allen quarry. The tower railing and dormered house in 1294.8 resemble the rear of Brunswick Street United Church at 2107 Brunswick (compare CR30K-1-6.107). The 1977 aerial shows a lot downhill. The houses, trucks and garage connect the views. This is a proposed search area for review.",
+      "sources": [
+        "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=b5547914-4d54-4868-abc2-2a29e6cfa7e7",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077971.523%2C5566893.556%2C-7077526.245%2C5567214.349&WIDTH=1470&HEIGHT=1060&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1977-07-01T12%3A00%3A00Z",
+        "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1986-01-08to-03-26p1-150.pdf#page=79",
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077971.523%2C5566893.556%2C-7077526.245%2C5567214.349&WIDTH=1470&HEIGHT=1060&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
+      ]
+    }
+  },
+  "photos": {
+    "1291.2": {
+      "site": "shops",
+      "caption": "Two players stand at the near end of a pool hall. Rows of triangular lamps hang over the tables.",
+      "width": 980,
+      "height": 1000,
+      "sha256": "924da6d2977a8a3617d95f482ad2d7232e97b5711eca3e110e892ce576a86eb5",
+      "note": "The file covers four streets. No reliable street number for the pool hall is visible."
+    },
+    "1291.3": {
+      "site": "shops",
+      "caption": "A uniformed man leans on a desk beside a television and a door marked “Private”.",
+      "width": 987,
+      "height": 1000,
+      "sha256": "788392e3778dff55581494927dce7c560d5995d857809b8fe7a1ddc1fffb8ada",
+      "note": "The catalogue mentions Division 508. The room’s street address remains unverified."
+    },
+    "1291.4": {
+      "site": "shops",
+      "caption": "A notice board and a wall calendar hang behind the men in the Division 508 room.",
+      "width": 924,
+      "height": 1000,
+      "sha256": "db720461684641fe7083b45d0606c89115ac03126d48882d32c9b6dcae4f1279",
+      "note": "The catalogue mentions Division 508. The room’s street address remains unverified."
+    },
+    "1291.5": {
+      "site": "bowling",
+      "caption": "A ball return stands between the seats and the wood-panelled bowling lanes.",
+      "width": 993,
+      "height": 1000,
+      "sha256": "1b0c4817bdc4ae9b380f4a3c44d60819dcd52116d691b5adda36a118497c2308"
+    },
+    "1291.6": {
+      "site": "bowling",
+      "caption": "A man walks past customers seated at the bowling alley’s refreshment counter.",
+      "width": 994,
+      "height": 1000,
+      "sha256": "23cbb25fe01b9599c842d341a400e0b43f9ffc0cabbe31041a3916e3a97f9801"
+    },
+    "1291.7": {
+      "site": "bowling",
+      "caption": "Empty stools face the counter. A row of coat hangers lines the wall.",
+      "width": 990,
+      "height": 1000,
+      "sha256": "8ef836a30a6c4c404ad03fa11e02b02ce0c3157f6e8288231526454d0766ad4f"
+    },
+    "1291.8": {
+      "site": "bowling",
+      "caption": "Bowling balls sit in the foreground, with a long view down the lanes to the pins.",
+      "width": 993,
+      "height": 1000,
+      "sha256": "a12a34ef13707218a1fc7d714f0e127b7fbd7bf1839b629f186f32b42068d22f"
+    },
+    "1291.9": {
+      "site": "print",
+      "caption": "People work among stacks of paper next to tall arched windows in a print shop.",
+      "width": 989,
+      "height": 1000,
+      "sha256": "f52b0087cfa7de8cb51ba5cb7852075fc156ff86c9d92d93d6d152b3541102b0"
+    },
+    "1291.10": {
+      "site": "print",
+      "caption": "Cartons stand in front of the printing machinery. Look for the marks on the support column.",
+      "width": 999,
+      "height": 1000,
+      "sha256": "7782f96f006bbc4fc50d4099a8174fc3fa33df252153a92e72d61aa53ea6829d"
+    },
+    "1291.11": {
+      "site": "shops",
+      "caption": "Pipes run overhead in this close view of a printing press.",
+      "width": 986,
+      "height": 1000,
+      "sha256": "5fd8bd9cff8cfdd0704ac2aa900b4e1cb840173492a868eb7f87a474779cdfe8",
+      "note": "Possibly the print shop in the preceding photographs. The machinery alone does not establish the building."
+    },
+    "1292.9": {
+      "site": "jetty",
+      "caption": "A bulldozer works on a bank of fill above the shoreline as dump trucks wait.",
+      "width": 1000,
+      "height": 986,
+      "sha256": "163b8aac1dfd3ac7b105f346b080b13160a203f30176da495fd4cc58a58c776e"
+    },
+    "1292.10": {
+      "site": "jetty",
+      "caption": "A line of trucks faces the camera. A chimney and a fragment of a painted sign rise behind them.",
+      "width": 1000,
+      "height": 991,
+      "sha256": "a72f1763a6acd5460d342a93a1cf8cf43fae65cef5bea5c1148983dc18b55d10"
+    },
+    "1292.11": {
+      "site": "jetty",
+      "caption": "Beyond the fill at the water’s edge, the steel frame of the Royal Bank tower rises above the waterfront.",
+      "width": 1000,
+      "height": 994,
+      "sha256": "f1e09697848c84ec49a972ba60321651d28b3e2b83aae3266dbfcccc1b2adb39"
+    },
+    "1292.12": {
+      "site": "jetty",
+      "caption": "Looking west from the timber apron, Morse’s Teas stands to the left and the City Market to the right.",
+      "width": 1000,
+      "height": 992,
+      "sha256": "2f7c87032ab2bf8078e765997607eacc2fe2574e76bcaf1114388a507c538d51"
+    },
+    "1293.1": {
+      "site": "duke",
+      "caption": "A worker stands beside an open pipe below the planks that cross the trench.",
+      "width": 1000,
+      "height": 982,
+      "sha256": "1d134d531e8eb10e786735df81861a5a4b808fe834430eee505f9376b7cb94f5"
+    },
+    "1293.2": {
+      "site": "duke",
+      "caption": "Two workers stand by the trench as Duke Street slopes down toward the harbour.",
+      "width": 1000,
+      "height": 994,
+      "sha256": "900e3082326c1dde373c42927556a808407b980f1db0b449a4f785c9aaf6a043"
+    },
+    "1293.3": {
+      "site": "duke",
+      "caption": "Barriers and a pole with a fire alarm box mark the uphill view toward Citadel Hill.",
+      "width": 1000,
+      "height": 991,
+      "sha256": "1a6ba93e524eee4005d0ff61d40323bd80540208d4ac070900b79a0e0adba52d"
+    },
+    "1293.4": {
+      "site": "duke",
+      "caption": "A trailer carries machinery beside the curb, with the harbour beyond.",
+      "width": 1000,
+      "height": 992,
+      "sha256": "36252727f41132dacaee5d15d1b930d113b956a36d701f04d6c7dee7ecab250b"
+    },
+    "1293.5": {
+      "site": "duke",
+      "caption": "A worker stands inside the timber shoring alongside a building wall.",
+      "width": 1000,
+      "height": 983,
+      "sha256": "84f5ddcb7764be5939af167fb546723d84d94be3500f8946c6db7a690c683aa3"
+    },
+    "1293.9": {
+      "site": "duke",
+      "caption": "The harbour opens up behind a trailer in this view down Duke Street.",
+      "width": 1000,
+      "height": 996,
+      "sha256": "dbc48f6040044e51aaab59904ba102da93cd5201ffe86e0ebaa75729ab16020a"
+    },
+    "1293.10": {
+      "site": "duke",
+      "caption": "Planks span the trench on the uphill side, with Citadel Hill in the distance.",
+      "width": 1000,
+      "height": 992,
+      "sha256": "dbf4eac9cf30a6abe878f61f91c443cb8f296a1004fc2e1b33d299d45a74529e"
+    },
+    "1293.11": {
+      "site": "duke",
+      "caption": "A small loader sits near a corner marked by a “No turns” sign.",
+      "width": 1000,
+      "height": 979,
+      "sha256": "dfcfd8bd5e5fd9713c8ec447fe166aee8cc1228f243e7f2c82d1da34b18b3b1e"
+    },
+    "1293.12": {
+      "site": "duke",
+      "caption": "A truck hugs the sidewalk behind a fire hydrant and a “No turns” sign.",
+      "width": 1000,
+      "height": 984,
+      "sha256": "4cb657c7191b555e413c5dfd3338ee98c0ebe93c2961f3222bdcbdc40ffa11c3"
+    },
+    "1294.1": {
+      "site": "jetty",
+      "caption": "Loaded truck J44 stands in front of a masonry building and tower at the fill site.",
+      "width": 1000,
+      "height": 968,
+      "sha256": "40adc54c30c330ce46e62b28410f63921ebeaf7dc83852b24180ff2388fc5e67"
+    },
+    "1294.3": {
+      "site": "jetty",
+      "caption": "Trucks tip their loads with a long wharf building behind them.",
+      "width": 1000,
+      "height": 981,
+      "sha256": "eb87c8de97ff2abe3168f7d372373aa2371ed0e8ce2fabf05686a848168ffff1"
+    },
+    "1294.4": {
+      "site": "pit",
+      "caption": "A raised truck bed frames a square church tower and arched windows.",
+      "width": 1000,
+      "height": 989,
+      "sha256": "fe1bc7b4b1f3b7efdc61263bbf94bf763f780f78fc4df790ec1f34fbd52dab23"
+    },
+    "1294.6": {
+      "site": "pit",
+      "caption": "A truck and a mound of fill sit below the church.",
+      "width": 1000,
+      "height": 978,
+      "sha256": "b0e6496b8d9ed3dbea42c2999b708c259a40d6ee10441008b889000621e63d56"
+    },
+    "1294.7": {
+      "site": "pit",
+      "caption": "Several trucks gather below a row of houses on the rim of the pit.",
+      "width": 1000,
+      "height": 971,
+      "sha256": "742a174b46480fa1859926d66664bf54570045982b7a8814f5f7ab7d363ddbd3",
+      "note": "Indirect match through neighbouring frames. The church tower is outside this view."
+    },
+    "1294.8": {
+      "site": "pit",
+      "caption": "A two-bay service station with stars above the doors stands below houses and a church tower.",
+      "width": 1000,
+      "height": 980,
+      "sha256": "6e346b192dc834a0e393989850d90e984039f2d5ad89697ad55f675a23d2df5a"
+    },
+    "1294.9": {
+      "site": "pit",
+      "caption": "A no-parking sign stands beside the service station and a mound of fill.",
+      "width": 1000,
+      "height": 971,
+      "sha256": "e16378b3f2880bba25d53ef8abe6de0dc52f3c1cfd310308d7e13cb8cbcb7357",
+      "note": "Indirect match through neighbouring frames. The church tower is outside this view."
+    },
+    "1294.10": {
+      "site": "pit",
+      "caption": "A truck unloads below a line of houses beside a snowy road.",
+      "width": 1000,
+      "height": 975,
+      "sha256": "f1d7e60751d013440273c69ee98c87aaef1f42cb03316252e2947d3c30efd5ba",
+      "note": "Indirect match through neighbouring frames. The church tower is outside this view."
+    },
+    "1294.11": {
+      "site": "duke",
+      "caption": "A deep trench leads down Duke Street toward the harbour.",
+      "width": 1000,
+      "height": 977,
+      "sha256": "eb4abdb93841f30f7eee72eb540e22524ae08f3f5fc50b8d4255c5fb1a90678b"
+    },
+    "1294.12": {
+      "site": "trading",
+      "caption": "A sign advertising coins marks the Trading Post at the northwest corner of Duke and Granville.",
+      "width": 1000,
+      "height": 967,
+      "sha256": "2238ccf2cf82dbe4bd8024c5fb68e1c7863a1932243b4bc16dd7e8241ceec8c8"
+    },
+    "1295.5": {
+      "site": "north",
+      "caption": "Looking west across the work site, poles and a road run in front of the Trade Mart.",
+      "width": 1000,
+      "height": 973,
+      "sha256": "a91cbe35849f299fa8c5ac4e2f632b34e824f526a013f82f23d71287244d5810"
+    },
+    "1295.6": {
+      "site": "north",
+      "caption": "The long wall of the Trade Mart rises above snowy mounds of soil.",
+      "width": 1000,
+      "height": 981,
+      "sha256": "fde698868d2a6ab6edf71e3ed0717754630c59032ab40af33e527a8c25c581e4"
+    },
+    "1295.7": {
+      "site": "north",
+      "caption": "An advertising sign and hoarding stand behind the excavated soil on the Barrington side.",
+      "width": 1000,
+      "height": 982,
+      "sha256": "60a1a9df83dfa8b902ce54819701f7d7d1d41aaf948d5cb78ceefd6fd949cb89"
+    },
+    "1295.8": {
+      "site": "north",
+      "caption": "A site shed and a fence separate the excavation from the businesses beyond.",
+      "width": 1000,
+      "height": 974,
+      "sha256": "66f861a3fb49cf5525db8e2e0b2fa4005ecaee646b9e4ed7b3d441c15a2f30e5"
+    },
+    "1295.9": {
+      "site": "north",
+      "caption": "A snowy lane leads past the Trade Mart on the right.",
+      "width": 1000,
+      "height": 971,
+      "sha256": "66139ccefaea638a36dc6f6dcc7d09b79f0286f83397b87c7d47210896cd7ab8"
+    },
+    "1295.10": {
+      "site": "north",
+      "caption": "Masts and the harbour appear above rooftops beyond the excavation.",
+      "width": 1000,
+      "height": 969,
+      "sha256": "6a6417ef8c8e20a93751c54573804d4cdaaf3a798b55d1965523a81b44fc4a56"
+    },
+    "1295.11": {
+      "site": "north",
+      "caption": "A billboard stands between the warehouses and a bank of excavated material.",
+      "width": 1000,
+      "height": 966,
+      "sha256": "35e6c586d7ae563f0836a3eee7704f37efec35a4b06a386b6d7c1c114e378748"
+    },
+    "1295.12": {
+      "site": "north",
+      "caption": "Timber and debris lie below a large roadside billboard.",
+      "width": 1000,
+      "height": 959,
+      "sha256": "afad8249b80c75acae9a0ad779934afa38077afe9131f1c94c7d55c9ffc34068"
+    },
+    "1296.6": {
+      "site": "jetty",
+      "caption": "A crane lifts a timber pile from the old jetty, looking east across the harbour.",
+      "width": 1000,
+      "height": 979,
+      "sha256": "20a24ac413d5d49060def6af1b974d987cb111e95c7341ae691cb0e0e32e1144"
+    },
+    "1296.7": {
+      "site": "jetty",
+      "caption": "Men stand near the crane at the end of the wharf, with Dartmouth across the water.",
+      "width": 1000,
+      "height": 965,
+      "sha256": "78502e628468744778c8fa9a44f3422ee91955c3a4c60fe371fed38367c730d2"
+    },
+    "1296.8": {
+      "site": "jetty",
+      "caption": "Timbers frame an open gap in the jetty, looking east across the water.",
+      "width": 1000,
+      "height": 980,
+      "sha256": "215d83def27f1e4bd1b966d87348892d91b40747533c3360c6bc21798ebe5015"
+    },
+    "1296.10": {
+      "site": "brunswick",
+      "caption": "Workers stand below a painted sign on the former Schofield Paper Co. building.",
+      "width": 1000,
+      "height": 972,
+      "sha256": "3b4faa8358221223b2c425dacd0877d021275160df4260f66a4d6681e4851a0c"
+    },
+    "1296.11": {
+      "site": "brunswick",
+      "caption": "A worker stands beside a parked pickup with the slope of Citadel Hill behind.",
+      "width": 1000,
+      "height": 986,
+      "sha256": "e19183a1966468c3870e709dc367ef1b714435b97d37b39b3c8d423a3dd68087"
+    },
+    "1296.12": {
+      "site": "brunswick",
+      "caption": "The pickup sits beside a broken concrete edge at the foot of Citadel Hill.",
+      "width": 1000,
+      "height": 959,
+      "sha256": "463ddb38e4dcb6347f3b93b9181928f44d4d0d0208c203a9d1641422c59d12a7"
+    },
+    "1299.3": {
+      "site": "howards",
+      "caption": "The painted words “Big Food House” run between windows above a sloping street.",
+      "width": 999,
+      "height": 1000,
+      "sha256": "5a42e269c2c586b8002fd799ac8448fffba4e5fea3fd8acac949fe508b344098"
+    },
+    "1299.4": {
+      "site": "tavern",
+      "caption": "A loaded dump truck turns beside a vertical tavern sign and a “No turns” sign.",
+      "width": 1000,
+      "height": 997,
+      "sha256": "b54d34e568df9c8f6c74747fd1bc579a506d7051babfa827526180209cff30b6"
+    },
+    "1299.9": {
+      "site": "allen",
+      "caption": "The driver of a Riley’s Construction dump truck looks out of the cab at the quarry.",
+      "width": 993,
+      "height": 1000,
+      "sha256": "80484472f99221ddb876e3c74876ff34dc4d4aee416269ee918daa35916c47cb"
+    },
+    "1299.10": {
+      "site": "allen",
+      "caption": "A dump truck tips material over the edge of the quarry.",
+      "width": 986,
+      "height": 1000,
+      "sha256": "083de21a7e83804ce354356a45ab1f9f01e192e29e458dbf52578af237f61b0f"
+    },
+    "1299.11": {
+      "site": "allen",
+      "caption": "Beyond a truck, a single smokestack at Tufts Cove stands across the harbour in Dartmouth.",
+      "width": 1000,
+      "height": 981,
+      "sha256": "43f97cfce91a797618c73c59c706d00e76d8e893865178b296543594a21c5db9"
+    }
+  }
+}
