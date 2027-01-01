@@ -37,6 +37,17 @@ class StreetPhotoTests(unittest.TestCase):
         self.assertEqual(sum(r['Confidence']=='tentative' for r in scans.values()),16)
         self.assertEqual(scans[PREFIX+'1294.8']['Confidence'],'tentative')
         self.assertNotEqual(scans[PREFIX+'1294.8']['Latitude'], scans[PREFIX+'1299.11']['Latitude'])
+        fill = [r for r in scans.values() if 'Proctor' in r['Subject location']]
+        lanes = [r for r in scans.values() if 'Conn & Martel' in r['Subject location']]
+        self.assertEqual((len(fill),len(lanes)),(6,4))
+        for group, radius, clue, source in [(fill, '50', 'demolition bid', '1967-06-29'),
+                                             (lanes, '35', 'candlepin', 'sportshall.ca')]:
+            for row in group:
+                self.assertEqual(row['Location status'], 'candidate for review')
+                self.assertEqual(row['Search radius (m)'], radius)
+                self.assertIn(clue, row['Evidence and limits (Time Lens)'])
+                self.assertIn(source, row['Additional references'])
+        self.assertNotIn('candlepin', scans[PREFIX+'1291.2']['Evidence and limits (Time Lens)'])
         self.assertEqual(scans[PREFIX+'1294.12']['Confidence'],'high')
         features = json.loads((dist/'data'/GEO).read_text())['features']
         self.assertEqual({f['id'] for f in features},set(scans))
@@ -45,9 +56,18 @@ class StreetPhotoTests(unittest.TestCase):
         for f in features:
             row = scans[f['id']]
             self.assertEqual(f['geometry']['coordinates'],[float(row['Longitude']),float(row['Latitude'])])
+            self.assertEqual(f['properties']['Evidence and limits (Time Lens)'], row['Evidence and limits (Time Lens)'])
             self.assertIn('id="'+row['Photo page'].split('#')[1]+'"',page)
             self.assertIn(row['Credit'],page)
             self.assertIn('work='+f['id'].removeprefix(PREFIX)+'&',row['Map comparison'])
+
+    def test_unrelated_companion_blocks_publication(self):
+        source = self.root/'web/works.json'
+        data = json.loads(source.read_text())
+        data['photos']['1294.8']['companion']['code'] = '1299.11'
+        source.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, 'Invalid companion'):
+            build(self.root)
 
     def test_changed_scan_blocks_publication(self):
         (self.root/'web/data/works/1291.2.jpg').write_bytes(b'not a photograph')

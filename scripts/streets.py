@@ -37,6 +37,11 @@ def read_works(stage, files):
             raise ValueError('Missing photo identifier or caption')
         if photo['site'] not in locations and (photo['site'] or not photo.get('reason')):
             raise ValueError('Invalid subject location for '+code)
+        if 'companion' in photo:
+            other = photo['companion']['code']
+            if (other == code or other not in photos or photos[other]['site'] != photo['site']
+                    or not photo['companion']['label']):
+                raise ValueError('Invalid companion photograph for '+code)
         raw = (folder/(code+'.jpg')).read_bytes()
         if not raw.startswith(b'\xff\xd8') or sha256(raw).hexdigest() != photo['sha256']:
             raise ValueError('Unreviewed scan for '+code)
@@ -70,7 +75,8 @@ def inventory(files, data, base):
             photo = data['photos'].get(code, {})
             site = data['locations'].get(photo.get('site'), {})
             conf = site.get('confidence','')
-            note = ' '.join(filter(None, (site.get('evidence'), photo.get('note'), photo.get('reason'))))
+            note = ' '.join(filter(None, (site.get('evidence'), site.get('context'),
+                                          photo.get('note'), photo.get('reason'))))
             if not code:
                 note = 'No individual scans reviewed for this remainder. Item identifiers and locations need confirmation.'
             yield {
@@ -123,13 +129,32 @@ def credit(code):
 
 def previews(data):
     parts = ['<p class="compare-links"><a href="./photos/">Browse all 52 photographs and compare their locations →</a></p><div class="time-strip">']
-    for code, label in [('1291.2','Inside the pool hall'),('1294.12','At the Trading Post'),('1299.4','Turning at the tavern')]:
+    for code, label in [('1291.8','Is this candlepin bowling?'),('1294.8','Where did the trucks unload?'),('1299.4','Turning at the tavern')]:
         p = data['photos'][code]
         parts.append(f'<figure><a href="./photos/#{code}"><img loading="lazy" width="{p["width"]}" height="{p["height"]}" src="../../data/works/{code}.jpg" alt="{esc(p["caption"])}"><strong>{label}</strong></a><figcaption><small>{credit(code)}</small></figcaption></figure>')
     return ''.join(parts)+'</div>'
 
 
+SOURCE_LABELS = {
+    'b5547914-4d54-4868-abc2-2a29e6cfa7e7': 'Pam Collins · 2107 Brunswick, CR30K-1-6.107',
+    '1967-02-28to1967-03-02': 'Trade Mart ramp · March 2, 1967, pp. 259–261',
+    '1967-06-29to1967-06-29': 'Allen demolition bid · June 29, 1967, pp. 594–595',
+    '1967-03-30to1967-04-13': 'Council property list · March 30, 1967, p. 327',
+    '102-93a.7.pdf': '1968 street map · HMA 102-93A.7 (69 MB PDF)',
+    '3aee1c24-0dd8-40c9-aeed-23d484239778': 'Building plan index · HMA 102-39H, p. 33',
+    '7c98c8fc-b619-44fe-a75f-3284bad0d817': 'Argyle at Buckingham · April 1967',
+    'cc76e2b4-bb61-4a33-973d-5b7f2010ed05': 'Street view · HMA 102-39-1-29',
+    '33699132865': 'The ball return · HMA 1291.5',
+    '32856409404': 'The pins · HMA 1291.8',
+    'halloffamers.sportshall.ca': 'Wilbert Martel · Canada’s Sports Hall of Fame',
+    'princealbertlibrary.ca': 'Canadian Press · February 20, 1930, p. 8',
+}
+
+
 def source_name(url):
+    for key, label in SOURCE_LABELS.items():
+        if key in url:
+            return label
     host = urlsplit(url).hostname
     if host == 'datacube.services.geo.ca':
         return 'NRCan aerial, ' + ('1947' if 'TIME=1947' in url else '1977')
@@ -152,7 +177,12 @@ def card(code, p, f, site, first):
     shot = "data/works/"+code+".jpg"
     refs = [f'<a href="{lookup}">{esc(f["title"])} · {f["ref"]}</a>']
     refs += [f'<a href="{esc(u)}">{esc(source_name(u))}</a>' for u in site.get('sources',[])]
-    reason = esc(' '.join(filter(None,(site.get('evidence'),p.get('note'),p.get('reason')))))
+    reason = ''.join(f'<p>{esc(t)}</p>' for t in
+                     (site.get('evidence'),site.get('context'),p.get('note'),p.get('reason')) if t)
+    related = ''
+    if other := p.get('companion'):
+        related = (f'<a class="related" href="#{other["code"]}">'
+                   f'{esc(other["label"])} · {other["code"]} →</a>')
     badge = CONFIDENCE[rank] + (' confidence' if rank in ('high','medium') else '')
     compare,coords = '', ''
     if site:
@@ -163,8 +193,8 @@ def card(code, p, f, site, first):
 <img src="../../../{shot}" width="{p["width"]}" height="{p["height"]}" alt="{caption}" loading="{'eager' if first else 'lazy'}">
 <span>{code} <b>⤢</b></span></a>
 <div class="frame-info"><p class="line"><time datetime="{f["date"]}">{f["date"]}</time><span>{badge}</span></p>
-<h3>{label}</h3><p class="clue">{caption}</p>{compare}
-<details><summary>Location evidence and sources</summary>{coords}<p>{reason}</p>
+<h3>{label}</h3><p class="clue">{caption}</p>{related}{compare}
+<details><summary>Location evidence and sources</summary>{coords}{reason}
 <ol>{''.join('<li>'+r+'</li>' for r in refs)}</ol></details>
 <small><a href="{lookup}">{credit(code)}</a></small></div></article>'''
 
@@ -176,7 +206,7 @@ def publish_works(stage, files, base):
     counts = Counter(r['Location status'] for r in rows)
     all_files = {f['ref'].removeprefix(PREFIX):f for f in files}
     total, online = sum(f['count'] for f in files), len(data['photos'])
-    first = ['1291.2','1299.4','1294.8']
+    first = ['1291.8','1294.8','1299.4']
     order = first+[c for c in data['photos'] if c not in first]
     cards = []
     for code in order:
@@ -186,7 +216,7 @@ def publish_works(stage, files, base):
     ranks = ''.join(f'<option value="{k}">{CONFIDENCE[k]} ({n})</option>' for k,n in Counter(r['Confidence'] for r in rows if r['Item retrieval code']).items())
     tally = ''.join(f'<li><a href="{esc(f["url"])}">{n} · {esc(f["title"])}</a> — {SCANS[n]} of {f["count"]} online</li>' for n,f in sorted(all_files.items()))
     markup=f'''
-<p class="view-intro">Step inside a pool hall, follow a loaded truck or look for a church tower above a fill site. These {online} photographs show Halifax as crews cleared the way for Scotia Square and the Cogswell Interchange.</p>
+<p class="view-intro">Can you spot the <a href="#1291.8">candlepin clues in the bowling alley</a>? A few blocks away, a <a href="#1294.8">church tower above a garage</a> may tell us where trucks unloaded in March 1968. Explore {online} photographs from the construction of Scotia Square and the Cogswell Interchange.</p>
 <p class="trail"><a href="../#works">← Back to the aerial views</a><a href="#coverage">Sources and downloads ↓</a></p>
 <details id="refine" hidden><summary>Search and filter photographs</summary>
 <form id="filters" role="search">

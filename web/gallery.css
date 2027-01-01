@@ -1,6 +1,8 @@
 .view-page main>p.view-intro {max-width:76ch;font-size:clamp(1.03rem,1.5vw,1.2rem)}
 .trail,.contact-heading,.line,.viewer-bar{display:flex;align-items:center;gap:.6rem 1.3rem;flex-wrap:wrap}
 .trail a,.on-map{font-weight:650}
+.frame-info .related{font-size:.95rem;font-weight:650}
+.frame-info details{max-width:100%;overflow-wrap:anywhere}
 #refine{border-block:1px solid var(--line);margin-top:1.3rem}
 #refine summary{padding:.8rem 0;color:var(--gold)}
 @media(min-width:581px){#refine[open] summary{display:none}}

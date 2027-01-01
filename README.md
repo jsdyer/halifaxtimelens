@@ -40,6 +40,8 @@ The links and short reading notes in `web/viewpoints.json` are manually curated.
 
 The 31 December 2026 review in `web/works.json` records each scan’s caption, checksum and subject evidence. The gallery shows the original perspective. The two maps draw the same estimated search area around each subject. Use the high or medium confidence filters for the 36 better-supported views. The other 16 are proposals for review, including six possible views of one fill site below Brunswick Street United Church. Repeated positions are intentional.
 
+Compare [the pins](https://coolcode.ca/halifaxtimelens/records/cogswell-scotia-square/photos/#1291.8) with the ball in 1291.5. The equipment supports candlepin bowling. The precise venue remains tentative. For [the fill site](https://coolcode.ca/halifaxtimelens/records/cogswell-scotia-square/photos/#1294.8), council minutes document demolition near Proctor Street. The exact unloading lot remains uncertain. The gallery, map and exports share the research in `works.json`. A companion link must lead to a different frame at the same proposed site.
+
 The offline build validates the reviewed images and produces a [CSV](https://coolcode.ca/halifaxtimelens/data/Halifax-Time-Lens-HMA-Coordinates.csv) and [GeoJSON](https://coolcode.ca/halifaxtimelens/data/Halifax-Time-Lens-HMA-Subjects.geojson). Sum the CSV’s “Photographs represented” column for 88. The 36 unseen photographs remain grouped by file with blank coordinates. GeoJSON contains 52 WGS 84 points in longitude, latitude order. They describe subjects, with no claim to exact camera positions or rectified footprints.
 
 ## Named viewpoints

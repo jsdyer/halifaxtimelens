@@ -124,6 +124,11 @@ async function focusWork(id, centre, zoom) {
     recenter.onclick = locate;
     caption.append(el('p', site.label + ' · ' + (site.confidence === 'tentative' ? 'Tentative match' : site.confidence + ' confidence')),
       el('p', 'The gold circle marks the approximate subject area (' + site.radius + ' m radius). The camera position may differ.'), recenter);
+    if (site.context) {
+      const evidence = el('details');
+      evidence.append(el('summary', 'What the photographs tell us'), el('p', site.evidence), el('p', site.context));
+      caption.append(evidence);
+    }
   } else {
     caption.append(el('p', 'Location unidentified. This photo has no map marker.'));
   }

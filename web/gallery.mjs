@@ -52,11 +52,13 @@ function followHash() {
   if (frame) show(frame);
   else if (viewer.open) viewer.close();
 }
-function move(offset) {
-  if (filtered.length < 2) return;
-  const next = filtered[(filtered.indexOf(current)+offset+filtered.length)%filtered.length];
+function switchFrame(next) {
   history.replaceState(history.state, '', '#'+next.id);
   show(next);
+}
+function move(offset) {
+  if (filtered.length < 2) return;
+  switchFrame(filtered[(filtered.indexOf(current)+offset+filtered.length)%filtered.length]);
 }
 function close() {
   if (history.state?.viewer) history.back();
@@ -65,12 +67,18 @@ function close() {
     viewer.close();
   }
 }
-sheet.addEventListener('click',event => {
-  const link = event.target.closest('.enlarge');
-  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+document.addEventListener('click',event => {
+  const link = event.target.closest('.enlarge, .related, .view-intro a[href^="#"]');
+  if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const frame = link.classList.contains('enlarge') ? link.closest('.scan-card') : get(link.hash.slice(1));
+  if (!frames.includes(frame)) return;
   event.preventDefault();
+  if (viewer.open) {
+    switchFrame(frame);
+    get('slide').querySelector('.related')?.focus({preventScroll:true});
+    return;
+  }
   opener = link;
-  const frame = link.closest('.scan-card');
   history.pushState({viewer:true}, '', '#'+frame.id);
   show(frame);
 });

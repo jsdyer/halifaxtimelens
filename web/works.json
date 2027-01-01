@@ -112,15 +112,18 @@
       "radius": 35,
       "kind": "building",
       "confidence": "tentative",
-      "evidence": "The Archives suggests Conn & Martel for the lanes. Compare the counter and bowling notices across the four scenes. HMA 102-16N-0016.37 and 102-39-1-29 suggest the southeast corner at Argyle on the 1947 mosaic. The business identification needs review.",
+      "evidence": "The Archives suggests Conn & Martel. A bowling sign at Argyle and Buckingham appears in an April 1967 street view (HMA 102-16N-0016.37). Council lists Conn & Martel Ltd. at 5216–5218 Buckingham Street. The counter and bowling notices link these interiors, but no sign here confirms the business.",
       "sources": [
         "https://archive.halifax.ca/archive/final/Portal/Default.aspx?component=AABC&record=7c98c8fc-b619-44fe-a75f-3284bad0d817",
         "https://archive.halifax.ca/archive/final/Portal/Default.aspx?component=AABC&record=cc76e2b4-bb61-4a33-973d-5b7f2010ed05",
         "https://www.flickr.com/photos/halifaxarchives/33699132865",
         "https://www.flickr.com/photos/halifaxarchives/32856409404",
         "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1967-03-30to1967-04-13p0327-0354.pdf#page=1",
-        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
-      ]
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077470.586%2C5566400.652%2C-7076802.669%2C5566979.621&WIDTH=1450&HEIGHT=1250&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z",
+        "https://halloffamers.sportshall.ca/?wilbert_martel=",
+        "https://princealbertlibrary.ca/padh/1930/February/Feb%2020%201930.pdf#page=8"
+      ],
+      "context": "The tall, slender pins in 1291.8 and the small ball in 1291.5 strongly suggest candlepin. The game dates to 1880 in Worcester, Massachusetts. Players roll a 4½-inch ball at ten pins, each 15 inches tall and just 3 inches wide. In 1930, Conn & Martel’s Halifax team held the Maritime and Maine candlepin title. Halifax alley owner Wilbert Martel set a world record of 213 in a single game."
     },
     "print": {
       "label": "Possible Allen Print, 5211 Duke Street",
@@ -157,13 +160,18 @@
       "radius": 50,
       "kind": "site",
       "confidence": "tentative",
-      "evidence": "The Archives leaves this site unidentified and rules out the L. W. Allen quarry. The tower railing and dormered house in 1294.8 resemble the rear of Brunswick Street United Church at 2107 Brunswick (compare CR30K-1-6.107). The 1977 aerial shows a lot downhill. The houses, trucks and garage connect the views. This is a proposed search area for review.",
+      "evidence": "The tower railing and dormers in 1294.6 and 1294.8 match details in Pam Collins’s view of Brunswick Street United Church at 2107 Brunswick (HMA CR30K-1-6.107). The two-bay garage and rooflines tie six views together. The likely site is downhill on the west side of Barrington, just north of former Proctor Street. The exact lot is uncertain.",
       "sources": [
         "https://archive.halifax.ca/archive/final/ViewRecordIsolated.aspx?template=Collection&record=b5547914-4d54-4868-abc2-2a29e6cfa7e7",
         "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077971.523%2C5566893.556%2C-7077526.245%2C5567214.349&WIDTH=1470&HEIGHT=1060&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1977-07-01T12%3A00%3A00Z",
         "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1986-01-08to-03-26p1-150.pdf#page=79",
-        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077971.523%2C5566893.556%2C-7077526.245%2C5567214.349&WIDTH=1470&HEIGHT=1060&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z"
-      ]
+        "https://datacube.services.geo.ca/ows/aerial?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=halifax&STYLES=&CRS=EPSG%3A3857&BBOX=-7077971.523%2C5566893.556%2C-7077526.245%2C5567214.349&WIDTH=1470&HEIGHT=1060&FORMAT=image%2Fpng&TRANSPARENT=true&TIME=1947-07-01T12%3A00%3A00Z",
+        "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1967-02-28to1967-03-02p0225-0239.pdf#page=9",
+        "https://legacycontent.halifax.ca/archives/HalifaxCityMinutes/documents/102-1a-1967-06-29to1967-06-29p0567-0596.pdf#page=28",
+        "https://www.halifax.ca/sites/default/files/documents/about-the-city/archives/102-93a.7.pdf",
+        "https://archive.halifax.ca/archive/final/Download.aspx?field=LINKAtt&record=3aee1c24-0dd8-40c9-aeed-23d484239778&showSave=False&template=LINK#page=33"
+      ],
+      "context": "The original file mentions L. W. Allen’s gravel pit. The Archives rules out the company’s quarry at 3733 Gottingen for these views. In March 1967, the city proposed a Trade Mart ramp across the Hart Agencies properties at 2128–2138 and 2146 Barrington. In June, council accepted Allen’s $5,277 demolition bid there. The minutes connect Allen to this block but don’t identify the unloading spot."
     }
   },
   "photos": {
@@ -193,31 +201,47 @@
     },
     "1291.5": {
       "site": "bowling",
-      "caption": "A ball return stands between the seats and the wood-panelled bowling lanes.",
+      "caption": "A bowler holds a small ball in one hand. More balls line the return between the lanes.",
       "width": 993,
       "height": 1000,
-      "sha256": "1b0c4817bdc4ae9b380f4a3c44d60819dcd52116d691b5adda36a118497c2308"
+      "sha256": "1b0c4817bdc4ae9b380f4a3c44d60819dcd52116d691b5adda36a118497c2308",
+      "companion": {
+        "code": "1291.8",
+        "label": "See the pins"
+      }
     },
     "1291.6": {
       "site": "bowling",
       "caption": "A man walks past customers seated at the bowling alley’s refreshment counter.",
       "width": 994,
       "height": 1000,
-      "sha256": "23cbb25fe01b9599c842d341a400e0b43f9ffc0cabbe31041a3916e3a97f9801"
+      "sha256": "23cbb25fe01b9599c842d341a400e0b43f9ffc0cabbe31041a3916e3a97f9801",
+      "companion": {
+        "code": "1291.7",
+        "label": "See the lobby"
+      }
     },
     "1291.7": {
       "site": "bowling",
-      "caption": "Empty stools face the counter. A row of coat hangers lines the wall.",
+      "caption": "A low desk faces the seats in the lobby. Coat hangers line the wall.",
       "width": 990,
       "height": 1000,
-      "sha256": "8ef836a30a6c4c404ad03fa11e02b02ce0c3157f6e8288231526454d0766ad4f"
+      "sha256": "8ef836a30a6c4c404ad03fa11e02b02ce0c3157f6e8288231526454d0766ad4f",
+      "companion": {
+        "code": "1291.6",
+        "label": "See the snack bar"
+      }
     },
     "1291.8": {
       "site": "bowling",
-      "caption": "Bowling balls sit in the foreground, with a long view down the lanes to the pins.",
+      "caption": "Look down the lanes at the tall, slender pins. Their shape and the small balls on the return suggest candlepin bowling.",
       "width": 993,
       "height": 1000,
-      "sha256": "a12a34ef13707218a1fc7d714f0e127b7fbd7bf1839b629f186f32b42068d22f"
+      "sha256": "a12a34ef13707218a1fc7d714f0e127b7fbd7bf1839b629f186f32b42068d22f",
+      "companion": {
+        "code": "1291.5",
+        "label": "See the ball in hand"
+      }
     },
     "1291.9": {
       "site": "print",
@@ -348,17 +372,26 @@
     },
     "1294.4": {
       "site": "pit",
-      "caption": "A raised truck bed frames a square church tower and arched windows.",
+      "caption": "A raised truck bed frames a square church tower. Look for a second, pointed spire at the far right.",
       "width": 1000,
       "height": 989,
-      "sha256": "fe1bc7b4b1f3b7efdc61263bbf94bf763f780f78fc4df790ec1f34fbd52dab23"
+      "sha256": "fe1bc7b4b1f3b7efdc61263bbf94bf763f780f78fc4df790ec1f34fbd52dab23",
+      "note": "The distant spire is consistent with the direction of St. Patrick’s Church when looking uphill from near Proctor Street.",
+      "companion": {
+        "code": "1294.6",
+        "label": "Compare the church tower"
+      }
     },
     "1294.6": {
       "site": "pit",
-      "caption": "A truck and a mound of fill sit below the church.",
+      "caption": "Two dormers stand out beside the church tower. Below them, a truck sits on a mound of fill.",
       "width": 1000,
       "height": 978,
-      "sha256": "b0e6496b8d9ed3dbea42c2999b708c259a40d6ee10441008b889000621e63d56"
+      "sha256": "b0e6496b8d9ed3dbea42c2999b708c259a40d6ee10441008b889000621e63d56",
+      "companion": {
+        "code": "1294.8",
+        "label": "Find the same dormers"
+      }
     },
     "1294.7": {
       "site": "pit",
@@ -366,14 +399,23 @@
       "width": 1000,
       "height": 971,
       "sha256": "742a174b46480fa1859926d66664bf54570045982b7a8814f5f7ab7d363ddbd3",
-      "note": "Indirect match through neighbouring frames. The church tower is outside this view."
+      "note": "Indirect match through neighbouring frames. The church tower is outside this view.",
+      "companion": {
+        "code": "1294.9",
+        "label": "Follow the roofline"
+      }
     },
     "1294.8": {
       "site": "pit",
       "caption": "A two-bay service station with stars above the doors stands below houses and a church tower.",
       "width": 1000,
       "height": 980,
-      "sha256": "6e346b192dc834a0e393989850d90e984039f2d5ad89697ad55f675a23d2df5a"
+      "sha256": "6e346b192dc834a0e393989850d90e984039f2d5ad89697ad55f675a23d2df5a",
+      "note": "The 1977 aerial shows a small building beside the lot. The building plans indexed under 2128 and 2156 Barrington (HMA 102-39H) may help identify the garage. Neither address is confirmed.",
+      "companion": {
+        "code": "1294.4",
+        "label": "See both church towers"
+      }
     },
     "1294.9": {
       "site": "pit",
@@ -381,7 +423,11 @@
       "width": 1000,
       "height": 971,
       "sha256": "e16378b3f2880bba25d53ef8abe6de0dc52f3c1cfd310308d7e13cb8cbcb7357",
-      "note": "Indirect match through neighbouring frames. The church tower is outside this view."
+      "note": "Indirect match through neighbouring frames. The church tower is outside this view.",
+      "companion": {
+        "code": "1294.8",
+        "label": "Compare the garage"
+      }
     },
     "1294.10": {
       "site": "pit",
@@ -389,7 +435,11 @@
       "width": 1000,
       "height": 975,
       "sha256": "f1d7e60751d013440273c69ee98c87aaef1f42cb03316252e2947d3c30efd5ba",
-      "note": "Indirect match through neighbouring frames. The church tower is outside this view."
+      "note": "Indirect match through neighbouring frames. The church tower is outside this view.",
+      "companion": {
+        "code": "1294.7",
+        "label": "Compare the houses"
+      }
     },
     "1294.11": {
       "site": "duke",
